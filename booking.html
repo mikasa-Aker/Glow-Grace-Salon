@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now - Glow & Grace Salon</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/toplogo.jpg" alt="Glow & Grace Salon Logo">
+                Glow & Grace Salon
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="booking.html" class="active">Book Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="booking-page">
+        <h1>Book Your Appointment</h1>
+        <p>Schedule your luxury treatment today. We'll confirm via email/phone.</p>
+        <form action="https://formspree.io/f/your-form-id" method="POST" class="booking-form"> <!-- Replace with your form handler (e.g., Formspree or Calendly) -->
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="+1 (416) 555-1234" required>
+
+            <label for="service">Service</label>
+            <select id="service" name="service" required>
+                <option value="">Select a Service</option>
+                <option value="Hair Cut & Style">Hair Cut & Style ($50+)</option>
+                <option value="Hair Coloring">Hair Coloring ($80+)</option>
+                <option value="Gel Manicure">Gel Manicure ($35+)</option>
+                <option value="Hydrating Facial">Hydrating Facial ($80+)</option>
+            </select>
+
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="time">Preferred Time</label>
+            <select id="time" name="time" required>
+                <option value="">Select Time</option>
+                <option value="9:00 AM">9:00 AM</option>
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="1:00 PM">1:00 PM</option>
+                <option value="2:00 PM">2:00 PM</option>
+                <option value="3:00 PM">3:00 PM</option>
+                <option value="4:00 PM">4:00 PM</option>
+                <option value="5:00 PM">5:00 PM</option>
+                <option value="6:00 PM">6:00 PM</option>
+            </select>
+
+            <label for="message">Additional Notes</label>
+            <textarea id="message" name="message" placeholder="Any special requests?"></textarea>
+
+            <button type="submit" class="btn-primary">Book Appointment</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p><strong>Address:</strong> 123 Beauty Blvd, Toronto, ON M5V 1A1</p>
+            <p><strong>Phone:</strong> <a href="tel:+14165551234">+1 (416) 555-1234</a></p>
+            <p><strong>Email:</strong> info@glowandgrace.com</p>
+            <p><strong>Hours:</strong> Mon-Fri 9AM-7PM, Sat 8AM-5PM, Sun Closed</p>
+            <div class="social-links">
+                <a href="#">Instagram</a> | <a href="#">Facebook</a>
+            </div>
+        </div>
+        <p>&copy; 2023 Glow & Grace Salon. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -7,17 +7,21 @@ function toggleMenu() {
 }
 
 // Smooth Scrolling for Nav Links
+// Smooth Scrolling for Nav Links (only for in-page anchors starting with #)
 document.querySelectorAll('.nav-links a').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
-        e.preventDefault();
-        const targetId = this.getAttribute('href').substring(1);
-        const targetSection = document.getElementById(targetId);
-        if (targetSection) {
-            targetSection.scrollIntoView({
-                behavior: 'smooth'
-            });
+        const href = this.getAttribute('href');
+        if (href.startsWith('#')) {  // Only prevent default and scroll for in-page links
+            e.preventDefault();
+            const targetId = href.substring(1);
+            const targetSection = document.getElementById(targetId);
+            if (targetSection) {
+                targetSection.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
         }
-        // Close mobile menu after clicking
+        // Close mobile menu after clicking (for all links)
         const navLinks = document.querySelector('.nav-links');
         const hamburger = document.querySelector('.hamburger');
         navLinks.classList.remove('active');
